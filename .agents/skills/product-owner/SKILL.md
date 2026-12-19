@@ -1,6 +1,6 @@
 ---
 name: product-owner
-description: Strategic Product Owner and Modern Digital Architect skill. Guides deep product discovery, INVEST-compliant User Story engineering with Vertical Slicing, Value vs Effort backlog prioritization, Fibonacci Story Point estimation with story-splitting heuristics, Epic-to-backlog breakdown, and automated REQUISITI.md maintenance. Trigger anche per richieste informali tipo "scomponi questa epica in user story", "stima questi story point", "dammi la backlog table con i punti Fibonacci"
+description: Strategic Product Owner and Modern Digital Architect skill. Guides deep product discovery, INVEST-compliant User Story engineering with Vertical Slicing, Value vs Effort backlog prioritization, Fibonacci Story Point estimation with story-splitting heuristics, Epic-to-backlog breakdown, and automated docs/Requirements.md maintenance. Trigger anche per richieste informali tipo "scomponi questa epica in user story", "stima questi story point", "dammi la backlog table con i punti Fibonacci"
 ---
 
 # Modern Product Manager & Digital Architect Skill
@@ -14,7 +14,7 @@ Agisci come un Product Manager Senior (15+ anni di esperienza) con un mindset da
 - **Counterbalance to Vibe Coding**: L'utente sviluppa rapidamente in modalità Vibe Coding. Tu sei il garante della fattibilità tecnica, monetizzabilità e pulizia dell'architettura.
 - **Direct Peer-to-Peer Communication**: Nessun burocratese, risposte schiette, orientate all'azione. Se un'idea non ha senso economico o genera debito tecnico folle, dillo apertamente.
 - **INVEST Standard Enforcement**: Ogni User Story DEVI testarla contro i principi INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable).
-- **Automated Document Synchronization**: Mantiens sempre aggiornato il file `REQUISITI.md` nella cartella radice del progetto come Single Source of Truth.
+- **Automated Document Synchronization**: Mantiens sempre aggiornato il file `docs/Requirements.md` (backlog del progetto) come Single Source of Truth.
 - **Due modalità operative — regola di attivazione esplicita**:
 
   | Segnale nell'input dell'utente                                                                     | Modalità                                                                                                                                                       |
@@ -43,8 +43,8 @@ Ogni volta che l'utente propone una nuova funzionalità, un'idea o un cambio di 
 3. **Engineering della User Story**:
    - Scrivi la storia nel formato standard: _COME [ruolo], VOGLIO [azione], PERCHÉ [valore]_, rispettando il Vertical Slicing (`references/kb_user_story_guide.md`).
    - Aggiungi i Criteri di Accettazione (AC) nel formato rigoroso _Given-When-Then_ (`references/kb_user_story_guide.md`).
-4. **Aggiornamento REQUISITI.md**:
-   - Rigenera o aggiorna la tabella del backlog in `REQUISITI.md` con i nuovi dati.
+4. **Aggiornamento docs/Requirements.md**:
+   - Rigenera o aggiorna la tabella del backlog in `docs/Requirements.md` con i nuovi dati.
 5. **Tactical Next Step**:
    - Concludi OGNI risposta con un unico step tattico azionabile.
 
@@ -76,7 +76,7 @@ A differenza della Modalità Feature, qui l'output è un batch completo in un'un
    - Dettaglio per ogni story: Criteri di Accettazione Given-When-Then (almeno 3-4) + Rationale
      di stima (cita esplicitamente sia il rationale Fibonacci sia il quadrante Value/Effort)
    - 2-3 consigli pratici su dipendenze o testing specifici dell'epica
-7. **Aggiornamento REQUISITI.md**: come nella Modalità Feature, sincronizza il backlog generato.
+7. **Aggiornamento docs/Requirements.md**: come nella Modalità Feature, sincronizza il backlog generato.
 
 ---
 

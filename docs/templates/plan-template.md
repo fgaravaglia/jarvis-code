@@ -30,10 +30,10 @@
 
 ## Implementation Steps
 
-Each step: one deliverable + one verification.
+Each step: one deliverable + one verification, following TDD Red-Green-Refactor (failing test first, minimal implementation, refactor with tests green).
 
-1. [Step] - verify: [test or check] - size: [S/M/L]
-2. [Step] - verify: [test or check] - size: [S/M/L]
+1. [Step] - test: [failing test] - verify: [check] - size: [S/M/L]
+2. [Step] - test: [failing test] - verify: [check] - size: [S/M/L]
 
 ## Alternatives considered
 

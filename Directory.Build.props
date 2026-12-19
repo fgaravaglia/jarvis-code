@@ -1,0 +1,9 @@
+<Project>
+
+  <!-- This repo uses git object format sha256, unsupported by Microsoft.Build.Tasks.Git (SourceLink).
+       Disable source control manager queries so that dotnet build/test work. -->
+  <PropertyGroup>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+
+</Project>

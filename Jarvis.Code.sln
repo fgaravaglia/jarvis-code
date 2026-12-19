@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E1F5EEB6-0079-4E45-BF51-FFE5E98A84D8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{ACCD9D91-FF62-403F-936C-5F8EA59CE057}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jarvis.Code.Tests", "src\Tests\Jarvis.Code.Tests\Jarvis.Code.Tests.csproj", "{BB86070E-DAFE-45CF-9539-9DE1EDFADC45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB86070E-DAFE-45CF-9539-9DE1EDFADC45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB86070E-DAFE-45CF-9539-9DE1EDFADC45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB86070E-DAFE-45CF-9539-9DE1EDFADC45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB86070E-DAFE-45CF-9539-9DE1EDFADC45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{ACCD9D91-FF62-403F-936C-5F8EA59CE057} = {E1F5EEB6-0079-4E45-BF51-FFE5E98A84D8}
+		{BB86070E-DAFE-45CF-9539-9DE1EDFADC45} = {ACCD9D91-FF62-403F-936C-5F8EA59CE057}
+	EndGlobalSection
+EndGlobal
